@@ -1,0 +1,6 @@
+{"cor":"vinho","topo":"COPA SP DE FUTEBOL JR.","rodape":"Copinha 2027","campeonato":false,"slides":[
+{"tipo":"abertura","sobre":"O Piauí em São Paulo","escudo":"fluminense","titulo":"Copinha","titulo2":"2027"},
+{"tipo":"lista","sobre":"Fluminense-PI","titulo":"Grupo *5*","itens":[{"escudo":"vocem","nome":"Vocem","uf":"SP"},{"escudo":"vitoria","nome":"Vitória","uf":"BA"},{"escudo":"csa","nome":"CSA","uf":"AL"}],"info":"Todos os jogos no Tonicão\n*Assis (SP)*"},
+{"tipo":"jogo","selo":"A estreia","time1":"fluminense","time2":"vocem","nome2":"Vocem","uf2":"SP","titulo":"Flu-PI x Vocem","quando":"Dom 03/01 · 18h15","onde":"Tonicão · Assis (SP)"},
+{"tipo":"lista","titulo":"Na sequência","itens":[{"data":"Qua\n06/01","escudo":"vitoria","nome":"Vitória","uf":"BA","texto":"x Vitória"},{"data":"Sáb\n09/01","escudo":"csa","nome":"CSA","uf":"AL","texto":"x CSA"}],"info":"Delegação viaja em 01/01\n*26 atletas no elenco*"},
+{"tipo":"cta","escudo":"fluminense","titulo":"O Tricolor","titulo2":"passa de fase?","botao":"Comente!"}]}
